@@ -3,4 +3,4 @@
 После запуска ввести имя и начать играть :) <br />
 Напомню - необходимо составить из труб путём их вращения замкнутую конструкцию, не должно быть висящих в воздухе кусков труб.<br />
 [скачать игру можно тут](http://romolus.ru/portfolio/2015GMTubes/_bin.rar)<br />
-![Pic1](http://romolus.ru/portfolio/2015GMTubes/Pic01.jpg).
+![Pic1](http://romolus.ru/portfolio/2015GMTubes/pic01.jpg).
