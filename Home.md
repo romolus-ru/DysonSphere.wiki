@@ -15,9 +15,9 @@ DysonSphere
 * **Engine.Utils.Settings** классы для работы с настройками
 * **Engine.Views** работа с окнами, компонентами и подобными экранными элементами
 * **Engine.Views.Templates** заготовки вспомогательных классов, например компонент ввода данных
-* **[GMTubes](../GMTubes)** Игровой модуль "Трубы" - вращая требы нужно получить замкнутую систему
+* **[GMTubes](../wiki/GMTubes)** Игровой модуль "Трубы" - вращая требы нужно получить замкнутую систему
 * **PathTester** тестирование создания путей на основе кривых безье
-* **[SettingsEditor](../SettingsEditor)** редактор настроек
+* **[SettingsEditor](../wiki/SettingsEditor)** редактор настроек
 * **SimpleMapEditor** простой редактор карты
 * **VisualizationDefault** визуализация на основе Windows Forms
 * **VisualizationOpenGL4** визуализация на основе Windows Forms + OpenGL
